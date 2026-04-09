@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wissal & Wissem — Portfolio</title>
+  <meta name="description" content="Recruitment portfolio of Wissal & Wissem — software, data, IoT, and digital product design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+  <div id="scroll-bar"></div>
+
+  <canvas id="stars"></canvas>
+  <div class="bg-grid"></div>
+  <div class="glow-orb glow-orb-a"></div>
+  <div class="glow-orb glow-orb-b"></div>
+  <div class="glow-orb glow-orb-c"></div>
+
+  <div class="nav-wrap">
+    <nav class="navbar">
+      <a href="#home" class="nav-brand">Wissal & Wissem</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contact" class="btn-nav">
+          <span>Get in touch</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-image-wrap">
+        <img src="assets/duo-hero.png" alt="Wissal and Wissem" />
+      </div>
+      <div class="hero-atmosphere"></div>
+      <div class="hero-scanlines"></div>
+      <div class="hero-center-light"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          Open to recruitment · 2026
+        </div>
+        <h1 class="hero-h1">
+          We build systems.<br>
+          We turn data into <span class="gradient-word">decisions</span>.<br>
+          We ship things.
+        </h1>
+        <p class="hero-sub">
+          Wissal &amp; Wissem — two engineers, one shared drive to
+          create technically rigorous and visually compelling work.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">
+            Explore our work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#about" class="btn btn-ghost">Meet the team</a>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <div class="scroll-hint-line"></div>
+        <div class="scroll-hint-dot"></div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-strip">
+      <div class="stat-item reveal delay-1">
+        <div class="stat-num" data-count="9">0</div>
+        <div class="stat-label">Projects presented across 5 domains</div>
+      </div>
+      <div class="stat-item reveal delay-2">
+        <div class="stat-num">Multi-disciplinary</div>
+        <div class="stat-label">Data · Software · IoT · BI · Product thinking</div>
+      </div>
+      <div class="stat-item reveal delay-3">
+        <div class="stat-num">Ready now</div>
+        <div class="stat-label">Recruitment-ready portfolio · Clear · Professional</div>
+      </div>
+    </div>
+
+    <!-- WHAT WE BUILD -->
+    <section class="build-section" id="build">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div class="section-tag">Capabilities</div>
+          <h2 class="section-h2">What we build</h2>
+          <p class="section-sub">Four practice areas. Dozens of project outputs. One shared standard of quality.</p>
+        </div>
+        <div class="build-grid">
+          <article class="build-card reveal delay-1">
+            <div class="build-num">01</div>
+            <h3>Software</h3>
+            <p>Interactive platforms and clean digital experiences engineered for clarity and scale.</p>
+          </article>
+          <article class="build-card reveal delay-2">
+            <div class="build-num">02</div>
+            <h3>Analytics</h3>
+            <p>Data storytelling, dashboards, and decision support that converts raw numbers into strategy.</p>
+          </article>
+          <article class="build-card reveal delay-3">
+            <div class="build-num">03</div>
+            <h3>IoT</h3>
+            <p>Embedded logic, connected devices, and smart access flows for the physical world.</p>
+          </article>
+          <article class="build-card reveal delay-4">
+            <div class="build-num">04</div>
+            <h3>Innovation</h3>
+            <p>Academic research and entrepreneurial thinking shaped into concrete, validated solutions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects-section" id="projects">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div class="section-tag">Selected work</div>
+          <h2 class="section-h2">Projects</h2>
+          <p class="section-sub">A curated view of the work we built, explored, and presented together.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal delay-1">
+            <div class="badges">
+              <span class="badge badge-ericsson">Ericsson</span>
+              <span class="badge">Power BI</span>
+              <span class="badge badge-w">Network</span>
+            </div>
+            <h3 class="project-h3">4G Network Optimization Dashboard</h3>
+            <p class="project-p">A Power BI project dedicated to analysing 4G network performance at Ericsson, with interactive dashboards highlighting quality indicators, anomalies, and actionable operational insight for telecom engineers.</p>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="badges">
+              <span class="badge badge-ericsson">Ericsson</span>
+              <span class="badge">Infrastructure</span>
+            </div>
+            <h3 class="project-h3">DCIM</h3>
+            <p class="project-p">Interactive data center infrastructure management — racks, ports, and connectivity visualised in a structured, intuitive interface built for Ericsson's operational teams.</p>
+          </article>
+
+          <article class="project-card reveal delay-3">
+            <div class="badges">
+              <span class="badge">Platform Design</span>
+            </div>
+            <h3 class="project-h3">Firma</h3>
+            <p class="project-p">A digital platform concept that reduces food waste by connecting needs, resources, and social impact through a thoughtful and purposeful user journey.</p>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="badges">
+              <span class="badge">IoT Prototype</span>
+            </div>
+            <h3 class="project-h3">Smart Access IoT Prototype</h3>
+            <p class="project-p">A connected prototype combining embedded systems, NFC interaction, and hardware logic to experiment with intelligent access control in a practical context.</p>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="badges">
+              <span class="badge">Recommendation</span>
+            </div>
+            <h3 class="project-h3">Netflix Recommendation Project</h3>
+            <p class="project-p">A personalised recommendation system inspired by streaming platforms, improving content discovery through structured data analysis and user modelling.</p>
+          </article>
+
+          <article class="project-card reveal delay-3">
+            <div class="badges">
+              <span class="badge">Sports Analytics</span>
+            </div>
+            <h3 class="project-h3">World Cup Analysis</h3>
+            <p class="project-p">Football data transformed into clear visuals, trend insights, and performance narratives through rigorous exploration and structured analytical output.</p>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="badges">
+              <span class="badge">Data Intelligence</span>
+            </div>
+            <h3 class="project-h3">Estate Mind</h3>
+            <p class="project-p">A real-estate market intelligence platform designed to structure complex market data and support smarter, faster decision-making through better visibility.</p>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <div class="badges">
+              <span class="badge">Academic</span>
+            </div>
+            <h3 class="project-h3">Statistics Project for Students</h3>
+            <p class="project-p">Quantitative reasoning made accessible — a student-oriented project built around structured explanation, data interpretation, and educational presentation.</p>
+          </article>
+
+          <article class="project-card reveal delay-3">
+            <div class="badges">
+              <span class="badge badge-r">Enactus</span>
+              <span class="badge">Entrepreneurship</span>
+            </div>
+            <h3 class="project-h3">Fertinat</h3>
+            <p class="project-p">An entrepreneurial initiative combining impact-driven innovation, practical thinking, and value creation developed within a competitive challenge environment.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="why-section">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div class="section-tag">Signal</div>
+          <h2 class="section-h2">More than a project list —<br>a signal of how we work</h2>
+        </div>
+        <div class="why-grid">
+          <article class="why-card reveal delay-1" data-n="01">
+            <h3>Versatility</h3>
+            <p>We move comfortably across data engineering, software development, visualisation, embedded systems, and product design — without losing depth in any of them.</p>
+          </article>
+          <article class="why-card reveal delay-2" data-n="02">
+            <h3>Execution</h3>
+            <p>We don't stop at concepts. Every idea becomes an output that can be shown, tested, deployed, and explained to a technical or non-technical audience.</p>
+          </article>
+          <article class="why-card reveal delay-3" data-n="03">
+            <h3>Communication</h3>
+            <p>We value clear storytelling, visual quality, and the discipline to present complex technical work in a way that lands — whether in a boardroom or a code review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div class="section-tag">The team</div>
+          <h2 class="section-h2">Same foundation.<br>Complementary directions.</h2>
+          <p class="section-sub">We share the same technical base — and that's precisely what makes our collaboration effective.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="profile-card reveal delay-1">
+            <div class="profile-img-wrap">
+              <img src="assets/wissal-card.png" alt="Illustrated portrait of Wissal" />
+              <div class="profile-img-overlay"></div>
+            </div>
+            <div class="profile-body">
+              <div class="profile-name">Wissal</div>
+              <div class="profile-role">Product thinking · Data analysis · Software design</div>
+              <p class="profile-bio">
+                Wissal combines analytical thinking, visual sensitivity, and structured problem-solving.
+                She contributes to turning ideas into coherent digital experiences and meaningful project directions —
+                ensuring that what is built is not just functional, but purposeful.
+              </p>
+              <div class="profile-tags">
+                <span class="profile-tag">Product Design</span>
+                <span class="profile-tag">Data Analysis</span>
+                <span class="profile-tag">SQL</span>
+                <span class="profile-tag">Power BI</span>
+                <span class="profile-tag">UX Research</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="profile-card reveal delay-2">
+            <div class="profile-img-wrap">
+              <img src="assets/wissem-card.png" alt="Illustrated portrait of Wissem" />
+              <div class="profile-img-overlay"></div>
+            </div>
+            <div class="profile-body">
+              <div class="profile-name">Wissem</div>
+              <div class="profile-role">Systems thinking · Analytics · Technical structuring</div>
+              <p class="profile-bio">
+                Wissem combines technical rigor, systems vision, and implementation discipline.
+                He contributes to making projects robust, readable, and well-structured from concept to delivery —
+                ensuring that what is designed can actually be built, maintained, and explained.
+              </p>
+              <div class="profile-tags">
+                <span class="profile-tag">Systems Architecture</span>
+                <span class="profile-tag">IoT</span>
+                <span class="profile-tag">Backend Dev</span>
+                <span class="profile-tag">BI Dashboards</span>
+                <span class="profile-tag">Network Analytics</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="about-note reveal">
+          <p>
+            We share many technical interests and complementary strengths. Rather than working in isolated roles,
+            we collaborate through a common mindset: understand the problem clearly, structure the solution carefully,
+            and present the result professionally.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="wrap">
+        <div class="contact-inner reveal">
+          <div class="section-tag" style="justify-content:center; margin-bottom:20px">Contact</div>
+          <h2 class="contact-h2">Ready to meet us?<br>Let's talk.</h2>
+          <p class="contact-sub">
+            We'd be glad to share more about our roles, methods, and technical contributions.
+            This site is a snapshot. The full story is a conversation.
+          </p>
+          <div class="contact-btns">
+  <a href="mailto:wissal.bahar@gmail.com,bahar.wissem@gmail.com" class="btn btn-primary">
+    Email us
+  </a>
+  
+</div><p></p>
+  <p class="contact-info">
+  Wissal: wissal.bahar@gmail.com<br>
+  Wissem: bahar.wissem@gmail.com
+</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <span class="footer-brand">Wissal & Wissem</span>
+        <span class="footer-note">Designed for project presentation and recruitment · 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  /* ── Custom cursor ── */
+  const cursor = document.getElementById('cursor');
+  const cursorRing = document.getElementById('cursor-ring');
+  let mx = -100, my = -100, rx = -100, ry = -100;
+  window.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  (function animateCursor() {
+    cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+    rx += (mx - rx) * .14; ry += (my - ry) * .14;
+    cursorRing.style.left = rx + 'px'; cursorRing.style.top = ry + 'px';
+    requestAnimationFrame(animateCursor);
+  })();
+
+  /* ── Scroll progress ── */
+  const bar = document.getElementById('scroll-bar');
+  window.addEventListener('scroll', () => {
+    const pct = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight) * 100;
+    bar.style.width = Math.min(pct, 100) + '%';
+  }, { passive: true });
+
+  /* ── Stars ── */
+  (function() {
+    const canvas = document.getElementById('stars');
+    const ctx = canvas.getContext('2d');
+    let W, H, stars = [];
+    function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+    resize();
+    window.addEventListener('resize', resize);
+    for (let i = 0; i < 180; i++) stars.push({
+      x: Math.random()*W, y: Math.random()*H,
+      r: Math.random()*1.2+.2, alpha: Math.random()*.6+.1,
+      speed: Math.random()*.015+.004, phase: Math.random()*Math.PI*2
+    });
+    (function draw(t) {
+      ctx.clearRect(0,0,W,H);
+      stars.forEach(s => {
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI*2);
+        ctx.fillStyle = `rgba(180,220,255,${s.alpha*(.6+.4*Math.sin(t*s.speed+s.phase))})`; ctx.fill();
+      });
+      requestAnimationFrame(draw);
+    })();
+  })();
+
+  /* ── Parallax ── */
+  const heroBgImg = document.querySelector('.hero-image-wrap img');
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced) {
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y < window.innerHeight * 1.4 && heroBgImg)
+        heroBgImg.style.transform = `translateY(${y * 0.22}px)`;
+    }, { passive: true });
+  }
+
+  /* ── Reveal on scroll ── */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* ── Counter ── */
+  function animateCount(el, target) {
+    const start = performance.now();
+    (function tick(now) {
+      const p = Math.min((now-start)/1600, 1);
+      el.textContent = Math.round((1-Math.pow(1-p,3))*target) + '+';
+      if (p < 1) requestAnimationFrame(tick);
+    })(start);
+  }
+  const cio = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { animateCount(e.target, +e.target.dataset.count); cio.unobserve(e.target); } });
+  }, { threshold: .5 });
+  document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
+
+  /* ── Card tilt ── */
+  if (!prefersReduced) {
+    document.querySelectorAll('.project-card,.why-card,.profile-card,.build-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const dx = (e.clientX-r.left-r.width/2)/(r.width/2);
+        const dy = (e.clientY-r.top-r.height/2)/(r.height/2);
+        card.style.transform = `translateY(-5px) rotateX(${-dy*3}deg) rotateY(${dx*3}deg)`;
+        card.style.transition = 'transform .1s ease';
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+        card.style.transition = 'all .26s cubic-bezier(.4,0,.2,1)';
+      });
+    });
+  }
+
+  /* ── Typewriter ── */
+  const sub = document.querySelector('.hero-sub');
+  if (sub && !prefersReduced) {
+    const text = sub.textContent; sub.textContent = ''; sub.style.opacity = '1'; let i = 0;
+    setTimeout(() => { const iv = setInterval(() => { if (i < text.length) sub.textContent += text[i++]; else clearInterval(iv); }, 18); }, 900);
+  }
+  </script>
+
+</body>
+</html>
